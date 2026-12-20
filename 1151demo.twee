@@ -1,0 +1,1456 @@
+:: StoryTitle
+1151 系統開發demo
+
+
+:: StoryData
+{
+  "ifid": "3F3702DC-73D4-4913-805F-1E649E0B0309",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "登入",
+  "zoom": 1
+}
+
+
+:: 前導 {"position":"250,100","size":"100,100"}
+<img class="bg" src="images/System_Development_table.jpeg">
+<h3>歡迎，<span class="nickname"></span>！</h3>
+<p>📋 主管審查四個重點：<b>功能範圍・開發時程・技術資源・資金預算</b></p>
+<p>⚠️ 每題選項都很像，仔細比較再作答！</p>
+<div class="lobby"></div>
+[[開始第一題->題目-1]]
+
+
+:: 登入 {"position":"100,100","size":"100,100"}
+<img class="bg" src="images/System_Development_table.jpeg">
+<h2>新型 POS 與庫存系統開發</h2>
+<p>你是這個專案的負責人，開發前必須先通過<b>高階主管審查</b>。</p>
+<input id="nickname" placeholder="輸入你的綽號" maxlength="12">
+[[加入遊戲->前導]]
+
+
+:: 結尾 {"position":"1300,100","size":"100,100"}
+<img class="bg" src="images/System_Development_everybody_happy.jpeg">
+<span class="stamp">核准</span>
+<h2>審查結果：獲得高階主管支持！</h2>
+<div class="key">劃定合理範圍：以業務核心為邊界</div>
+<div class="key">規劃合理時程：用里程碑交付成果</div>
+<div class="key">資源分配妥適：顧問支援＋內部培訓</div>
+<div class="key">預算有效執行：完整估算、分期撥款</div>
+<p>🎉 董事會正式批准：組成「專業整合開發小組」！</p>
+
+
+:: 講解-1 {"position":"250,300","size":"100,100"}
+<img class="bg" src="images/System_Development_boss_assign.jpeg">
+<img class="bg-right" src="images/System_Development_boss_praise.jpeg">
+<img class="bg-wrong" src="images/System_Development_boss_sad.jpeg">
+<h3>講解 1：功能範圍</h3>
+<div class="yes">正確答案：C
+第一期＝業務核心＋法規必要，其他需求列清單、請各單位簽核。</div>
+<div class="trap">A 按部門分配名額：範圍要看業務需要，不是分名額</div>
+<div class="trap">B 漏掉電子發票：法規要求，不能延後</div>
+<div class="trap">D 先做行銷功能：沒有結帳，點數根本無處可用</div>
+[[下一題->題目-2]]
+
+
+:: 講解-2 {"position":"550,300","size":"100,100"}
+<img class="bg" src="images/System_Development_boss_assign.jpeg">
+<img class="bg-right" src="images/System_Development_boss_praise.jpeg">
+<img class="bg-wrong" src="images/System_Development_boss_sad.jpeg">
+<h3>講解 2：開發時程與進度</h3>
+<div class="yes">正確答案：D
+合理時程＋可驗收的里程碑，主管看的是交付成果，不只是報告。</div>
+<div class="trap">A 只開會不交付：問題到最後才爆發</div>
+<div class="trap">B 6 個月硬趕：時程不合理，加班犧牲品質</div>
+<div class="trap">C 多留 6 個月緩衝：拉長到 18 個月，等於沒控管</div>
+[[下一題->題目-3]]
+
+
+:: 講解-3 {"position":"850,300","size":"100,100"}
+<img class="bg" src="images/System_Development_CTO.jpeg">
+<img class="bg-right" src="images/System_Development_CTO_praise.jpeg">
+<img class="bg-wrong" src="images/System_Development_CTO_sad.jpeg">
+<h3>講解 3：技術門檻與資源配置</h3>
+<div class="yes">正確答案：A
+熟悉技術降風險，缺口找顧問並培訓，上線後團隊自己能維護。</div>
+<div class="trap">B 整包外包：上線後沒人懂，維護全靠廠商</div>
+<div class="trap">C 邊做邊學新技術：沒有配套，就是技術不足</div>
+<div class="trap">D 先停工受訓半年：方向對但過頭，變成時程問題</div>
+[[下一題->題目-4]]
+
+
+:: 講解-4 {"position":"1150,300","size":"100,100"}
+<img class="bg" src="images/System_Development_fin.jpeg">
+<img class="bg-right" src="images/System_Development_fin_praise.jpeg">
+<img class="bg-wrong" src="images/System_Development_fin_sad.jpeg">
+<h3>講解 4：資金投入與預算執行</h3>
+<div class="yes">正確答案：B
+成本估算完整、預備金適度，依里程碑分期撥款，才追得到錢花在哪。</div>
+<div class="trap">A 壓低總額：漏算訓練與維運，後期必定不夠</div>
+<div class="trap">C 多加五成預備金：浮編，排擠其他專案</div>
+<div class="trap">D 核准後一次撥付：編得對，但無法追蹤執行</div>
+[[看審查結果->結尾]]
+
+
+:: 題目-1 {"position":"100,300","size":"100,100"}
+<img class="bg" src="images/System_Development_boss_assign.jpeg">
+<h3>題目 1：功能範圍</h3>
+<p>📋 各單位需求：即時結帳、庫存同步、電子發票、會員點數、行銷簡訊、門市排班</p>
+<p>第一期只有 6 個月，預算只夠做一半的需求。<b>你要如何決定第一期的範圍？</b></p>
+
+<div class="opt">依各單位提出的需求數量比例分配名額，讓每個單位都有功能納入第一期。</div>
+<div class="opt">以即時結帳與庫存同步為核心，電子發票等其餘需求全部排入第二期開發。</div>
+<div class="opt">以即時結帳、庫存同步與電子發票為第一期，其餘需求列清單請各單位簽核確認。</div>
+<div class="opt">先開發老闆最重視的會員點數與行銷簡訊，提升營收後再補齊其他核心功能。</div>
+[[看講解->講解-1]]
+
+
+:: 題目-2 {"position":"400,300","size":"100,100"}
+<img class="bg" src="images/System_Development_boss_time.jpeg">
+<h3>題目 2：開發時程與進度</h3>
+<p>主管問：「這套系統要做多久？進度要怎麼讓我掌握？」</p>
+<div class="opt">預估 12 個月，每月召開進度會議，於第 12 個月完成後一次全面上線。</div>
+<div class="opt">預估 6 個月以搶占市場，每週回報進度，若落後則由團隊加班追趕。</div>
+<div class="opt">預估 12 個月，另保留 6 個月緩衝期，讓團隊依實際情況彈性調整。</div>
+<div class="opt">預估 12 個月，切分 4 個里程碑，每個里程碑交付可測試的功能並驗收。</div>
+[[看講解->講解-2]]
+
+
+:: 題目-3 {"position":"700,300","size":"100,100"}
+<img class="bg" src="images/System_Development_CTO.jpeg">
+<h3>題目 3：技術門檻與資源配置</h3>
+<p>技術長問：「團隊沒做過即時庫存同步，技術上你打算怎麼處理？」</p>
+<div class="opt">盤點團隊能力，核心模組用熟悉的技術，同步模組請顧問協助並培訓內部人員。</div>
+<div class="opt">盤點團隊能力，核心模組用熟悉的技術，同步模組整包外包給專業廠商開發。</div>
+<div class="opt">採用業界最新的雲端架構提升競爭力，讓團隊在開發期間邊做邊學。</div>
+<div class="opt">盤點團隊能力，先暫停專案半年，讓全員受訓取得認證後再開始開發。</div>
+[[看講解->講解-3]]
+
+
+:: 題目-4 {"position":"1000,300","size":"100,100"}
+<img class="bg" src="images/System_Development_fin.jpeg">
+<h3>題目 4：資金投入與預算執行</h3>
+<p>財務主管問：「預算怎麼編？你要怎麼確保錢花在刀口上？」</p>
+<div class="opt">估算開發、硬體與測試成本，壓低總額提高過審機率，不足時再追加預算。</div>
+<div class="opt">估算開發、硬體、測試、訓練與維運成本，編列適度預備金，依里程碑分期撥款。</div>
+<div class="opt">估算開發、硬體、測試、訓練與維運成本，另加五成預備金以防萬一。</div>
+<div class="opt">估算開發、硬體、測試、訓練與維運成本，核准後一次撥付給團隊自主運用。</div>
+[[看講解->講解-4]]
+
+
+:: StoryScript [script]
+/* =========================================================
+   設定區：只需要改這裡
+   ========================================================= */
+var SHEET_URL  = "https://script.google.com/macros/s/AKfycbw0x_Yi-jgH9ETjjOXLK7KjgtwPC-MnS2UBXIGO3BcMftIuDvjB3YFVxtUys8_KZFK4Mw/exec"; // Apps Script 部署後的網址（結尾是 /exec）；還沒貼＝單機模式
+
+var MUSIC_FILE = "audio/System_Development_music.mp3";
+
+var PHASE_NAME = "初步規劃與需求調查";       // 進度條最前面的階段名稱
+
+/* =========================================================
+   頁面命名規則：照這個規則取名，程式就會自動運作
+   登入 → 前導 → 題目-1 → 講解-1 → 題目-2 → 講解-2 …… → 結尾
+   ========================================================= */
+var LOGIN = "登入", LOBBY = "前導", ENDING = "結尾";
+
+/* =========================================================
+   以下程式不需要修改
+   ========================================================= */
+var online  = SHEET_URL.indexOf("http") === 0;
+var LETTERS = "ABCD";
+
+// ---------- 小工具 ----------
+var memory = {};
+function load(k, d) {
+  try { var v = sessionStorage.getItem("twq-" + k); return v ? JSON.parse(v) : d; }   // 每個分頁各自記住，出題組和學生可以開在同一個瀏覽器
+  catch (e) { return k in memory ? memory[k] : d; }
+}
+function save(k, v) {
+  memory[k] = v;
+  try { sessionStorage.setItem("twq-" + k, JSON.stringify(v)); } catch (e) {}
+}
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function $(sel, root) { return (root || document).querySelector(sel); }
+function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+function pageEl() { var all = $$("tw-passage"); return all[all.length - 1]; }  // 目前顯示的頁面
+
+// ---------- 1. 找出所有頁面，排出出題組開放的順序 ----------
+var names = [], optCount = {}, optTexts = {}, answerKey = {}, topics = {};
+$$("tw-passagedata").forEach(function (p) {
+  var name = p.getAttribute("name");
+  names.push(name);
+  var m = name.match(/^題目-(\d+)$/);
+  if (m) {
+    optTexts[m[1]] = (p.textContent.match(/<div class=["']opt["']>[\s\S]*?<\/div>/g) || [])
+      .map(function (t) { return t.replace(/<[^>]+>/g, "").trim(); });   // 講解頁會用到選項全文
+    optCount[m[1]] = optTexts[m[1]].length || 4;
+    var t = p.textContent.match(/<h3>[^<：:]*[：:]\s*([^<]+)<\/h3>/);
+    topics[m[1]] = t ? t[1].trim() : "";                                   // 結尾頁會用到題目主題
+  }
+  var e = name.match(/^講解-(\d+)$/);
+  var k = e && p.textContent.match(/正確答案[：:\s]*([A-D])/);
+  if (k) { answerKey[e[1]] = k[1]; }                                     // 結尾頁會用到正確答案
+});
+var qCount = 0;
+while (names.indexOf("題目-" + (qCount + 1)) !== -1) { qCount++; }
+var PAGES = [];                                 // ["題目-1", "講解-1", ……, "結尾"]
+for (var n = 1; n <= qCount; n++) {
+  PAGES.push("題目-" + n);
+  if (names.indexOf("講解-" + n) !== -1) { PAGES.push("講解-" + n); }
+}
+if (names.indexOf(ENDING) !== -1) { PAGES.push(ENDING); }
+
+function pageInfo(name) {                       // "講解-3" → { type: "講解", q: 3 }
+  var m = String(name).match(/^(題目|講解)-(\d+)$/);
+  return m ? { type: m[1], q: +m[2] } : null;
+}
+function label(name) {
+  if (!name) return "大廳";
+  return name === ENDING ? "結尾" : name.replace("-", " ");
+}
+
+// ---------- 2. 狀態 ----------
+var me      = null;                   // 目前登入的人 { id, name, key }（key 只有出題組有）；每次打開都要重新登入
+var answers = {};                     // 自己每題的答案 { "1": "C" }
+var lastMe  = load("me", null);       // 這個分頁上次登入的人：重新整理後輸入「同一個綽號」就接著玩，不會被算成兩個人
+var round   = load("round", null);    // 目前場次（出題組按「重新開始」會換）
+var progress = online ? null : "";    // 出題組開放到哪一頁；"" = 大廳；null = 還沒連上
+var players = [];                     // 已加入的同學 [{ id, name }]
+var counts  = {};                     // 每題統計 { "1": { "A": 3, "C": 5 } }
+var fails   = 0;                      // 連續連線失敗次數
+var current = "";                     // 目前所在頁面（開始時一律回到登入頁）
+var isTeacher = function () { return online && me && me.key; };
+
+// ---------- 3. 背景音樂（第一次點擊畫面時開始） ----------
+if (MUSIC_FILE) {
+  var music = new Audio(MUSIC_FILE);
+  music.loop = true;
+  music.volume = 0.5;
+  document.addEventListener("click", function () {
+    if (music.paused) { music.play().catch(function () {}); }
+  });
+}
+
+// ---------- 4. 換頁 ----------
+function linkTarget(link) {
+  var ex = link.closest("tw-expression");
+  return ex && window.jQuery ? jQuery(ex).data("linkPassageName") : null;
+}
+var jumping = false;
+function goTo(name, tries) {
+  if (!name || names.indexOf(name) === -1) return;
+  if (name === current && !tries) return;
+  var before = pageEl();
+  var ex = jQuery("<tw-expression style='display:none'><tw-link></tw-link></tw-expression>");
+  ex.data("linkPassageName", name);
+  jQuery("tw-story").append(ex);
+  jumping = true;
+  current = name;
+  ex.find("tw-link")[0].click();
+  jumping = false;
+  ex.remove();
+  setTimeout(function () {                       // 確認真的換頁了，沒有就再試一次
+    if (pageEl() === before && current === name && (tries || 0) < 5) { goTo(name, (tries || 0) + 1); }
+  }, 250);
+  render();
+}
+function home() { return progress ? progress : LOBBY; }   // 學生應該在的頁面
+
+function openIndex() { return online ? (progress ? PAGES.indexOf(progress) : -1) : PAGES.length; }
+function isOpen(name) {
+  if (name === LOGIN) return true;
+  if (!me) return false;                                  // 還沒登入
+  var i = PAGES.indexOf(name);
+  if (i === -1 || !online || isTeacher()) return true;    // 前導、單機模式、出題組：都開放
+  return progress !== null && i <= openIndex();
+}
+function canAnswer(q) {                                   // 講解還沒公布才能作答
+  if (!online) return true;
+  var e = PAGES.indexOf("講解-" + q);
+  return e === -1 || e > openIndex();
+}
+
+// ---------- 5. 傳資料給試算表 ----------
+// 全班同時作答時，試算表可能來不及接收 → 先放進 outbox，確認收到才拿掉，沒收到會自動重送
+var outbox = load("outbox", []);
+function post(data) {
+  if (!online) return Promise.resolve();
+  data.id = me.id;
+  data.name = me.name;
+  data.round = data.round || round;
+  data.sent = Date.now();
+  data.tries = 1;
+  outbox = outbox.filter(function (x) { return !(x.type === data.type && x.q === data.q); });
+  outbox.push(data);
+  save("outbox", outbox);
+  return send(data);
+}
+function send(data) {
+  var body = { type: data.type, id: data.id, name: data.name, q: data.q, choice: data.choice };
+  return fetch(SHEET_URL, { method: "POST", mode: "no-cors", body: JSON.stringify(body) })
+    .catch(function () {});
+}
+function checkOutbox(d) {
+  var now = Date.now();
+  outbox = outbox.filter(function (x) {
+    if (x.round === null || x.round === undefined) { x.round = String(d.round); }
+    if (String(x.round) !== String(d.round)) return false;                 // 已經換場，舊的不送
+    var got = x.type === "join"
+      ? (d.players || []).some(function (p) { return p.id === x.id && p.name === x.name; })
+      : ((d.done || {})[x.q] || []).indexOf(x.id) !== -1;
+    if (got || x.tries >= 10) return false;                                // 收到了（或試了 10 次）
+    if (now - x.sent > 8000 + Math.random() * 4000) {                      // 8～12 秒還沒出現 → 重送
+      x.sent = now;
+      x.tries++;
+      send(x);
+    }
+    return true;
+  });
+  save("outbox", outbox);
+}
+var seq = 0, lastSeq = 0;
+function update(extra, force) {     // force：出題組操作的回應一定採用
+  if (!online) return Promise.resolve();
+  var my = ++seq;
+  var url = SHEET_URL + (extra || "?") + "&t=" + Date.now();   // 加上時間，避免瀏覽器用舊的暫存資料
+  return fetch(url, { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (d.error) { return d; }
+      if (my < lastSeq && !force) return d;               // 舊的回應晚到，不採用
+      lastSeq = Math.max(lastSeq, my);
+      if (force) { lastSeq = ++seq; }                     // 比它早送出的例行同步都作廢
+      fails = 0;
+      receive(d);
+      return d;
+    })
+    .catch(function () { fails++; return {}; });
+}
+function receive(d) {
+  if (round !== null && String(d.round) !== String(round)) {
+    answers = {};                                         // 出題組按了「重新開始」→ 清掉舊答案
+    save("answers", answers);
+    if (me && !me.key) {                                  // 重新加入新的一場
+      post({ type: "join", round: String(d.round) });
+      lastMe = { id: me.id, name: me.name, round: String(d.round) };
+      save("me", lastMe);
+    }
+  }
+  round = String(d.round);
+  save("round", round);
+  players = d.players || [];
+  counts = d.counts || {};
+  if (me && !me.key) { checkOutbox(d); }
+  var old = progress;
+  progress = d.progress || "";
+  if (me && old !== progress && current !== LOGIN) { goTo(home()); }   // 出題組開放新頁面 → 全班（含出題組的畫面）一起前往
+}
+if (online) {
+  (function loop() {                    // 每 4～5.5 秒同步一次；每台時間錯開，請求不會擠在同一秒
+    var wait = new Promise(function (ok) { setTimeout(ok, 15000); });        // 卡住超過 15 秒就不等了
+    Promise.race([update(), wait]).then(function () { setTimeout(loop, 4000 + Math.random() * 1500); });
+  })();
+  // 切回這個分頁、或手機從背景回來時，立刻同步一次（背景分頁的計時器會被瀏覽器放慢）
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) { update(); } });
+  window.addEventListener("focus", function () { update(); });
+}
+
+// Harlowe 重新整理時會自動接續上次的頁面 → 改成一律從登入頁開始
+(function startAtLogin() {
+  if (pageEl()) { goTo(LOGIN); } else { setTimeout(startAtLogin, 50); }
+})();
+
+// ---------- 6. 登入 ----------
+var loggingIn = false;                  // 正在驗證出題組密碼：不要重複登入
+function login() {
+  if (loggingIn) return;
+  var input = $("#nickname", pageEl());
+  var name = input ? input.value.trim().slice(0, 12) : "";
+  if (!name) {
+    if (input) { input.classList.remove("shake"); void input.offsetWidth; input.classList.add("shake"); input.focus(); }
+    return;
+  }
+  if (online && name === "出題組") {                        // 出題組登入：輸入密碼
+    var key = (prompt("請輸入出題組密碼") || "").trim();
+    if (!key) return;
+    loggingIn = true;
+    document.body.classList.add("logging-in");             // 按鈕顯示「驗證中…」
+    update("?action=check&key=" + encodeURIComponent(key), true).then(function (d) {
+      loggingIn = false;
+      document.body.classList.remove("logging-in");
+      if (d.error || !d.round) { alert(d.error || "連線失敗，請再試一次"); return; }
+      me = { id: "teacher", name: "出題組", key: key };   // 出題組身分不記住，重新整理要再輸入密碼
+      document.body.classList.add("teacher");
+      goTo(progress || LOBBY);
+    });
+    return;
+  }
+  if (me && !me.key) {
+    me = { id: me.id, name: name };                           // 「改綽號」：還是同一個人
+  } else if (lastMe && lastMe.name === name && round !== null && String(lastMe.round) === String(round)) {
+    me = { id: lastMe.id, name: name };                       // 重新整理後輸入同一個綽號：接著玩
+    answers = load("answers", {});
+  } else {
+    me = { id: "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: name };   // 新同學
+    answers = {};
+  }
+  lastMe = { id: me.id, name: me.name, round: round };
+  save("me", lastMe);
+  save("answers", answers);
+  post({ type: "join" }).then(function () { update(); });
+  goTo(online ? home() : LOBBY);
+}
+
+// ---------- 7. 點擊：登入、擋住未開放頁面、作答 ----------
+document.addEventListener("click", function (e) {
+  if (jumping) return;
+
+  if (e.target.closest(".rename")) { goTo(LOGIN); return; }
+
+  var opt = e.target.closest(".opt");
+  if (opt) { tidy(pageEl()); answer(opt); return; }
+
+  var link = e.target.closest("tw-link");
+  if (!link) return;
+  var target = linkTarget(link);
+  if (!target) return;
+
+  if (current === LOGIN) {                                // 登入頁的連結 → 先檢查綽號
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    login();
+    return;
+  }
+  if (isTeacher() && target === PAGES[openIndex() + 1] && current === (progress || LOBBY)) {   // 出題組在目前進度按「下一題」＝開放給全班
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    teacherAction("set", target);
+    return;
+  }
+  if (!isOpen(target)) {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    return;
+  }
+  current = target;
+}, true);
+
+document.addEventListener("keydown", function (e) {      // 輸入綽號後按 Enter 也能登入
+  if (e.isComposing || e.keyCode === 229) return;         // 注音、倉頡選字時按的 Enter 不算
+  if (e.key === "Enter" && e.target.id === "nickname") { login(); }
+});
+
+function answer(opt) {
+  var info = pageInfo(current);
+  if (!info || info.type !== "題目" || !me || isTeacher()) return;
+  if (answers[info.q] || !canAnswer(info.q)) return;
+  var letter = LETTERS[$$(".opts .opt", pageEl()).indexOf(opt)];
+  if (!letter) return;
+  answers[info.q] = letter;
+  save("answers", answers);
+  render();
+  post({ type: "answer", q: info.q, choice: letter }).then(function () { update(); });
+}
+
+// ---------- 8. 畫面元件 ----------
+var scene = document.createElement("div");   // 電腦版：滿版背景圖
+scene.id = "scene";
+document.body.insertBefore(scene, document.body.firstChild);
+
+var nav = document.createElement("div");     // 進度條
+nav.id = "nav";
+document.body.insertBefore(nav, scene.nextSibling);
+
+var box = document.createElement("div");     // 全班作答長條圖
+box.id = "vote-box";
+
+var tbar = document.createElement("div");    // 出題組控制台
+tbar.id = "teacher-bar";
+document.body.appendChild(tbar);
+
+document.addEventListener("error", function (e) {        // 找不到圖片時不顯示破圖
+  if (e.target.tagName === "IMG") { e.target.classList.add("missing"); }
+}, true);
+
+nav.addEventListener("click", function (e) {
+  var chip = e.target.closest("[data-go]");
+  if (chip && isOpen(chip.getAttribute("data-go"))) { goTo(chip.getAttribute("data-go")); }
+});
+
+tbar.addEventListener("click", function (e) {
+  var btn = e.target.closest("button");
+  if (!btn || btn.disabled) return;
+  var act = btn.getAttribute("data-act");
+  if (act === "logout") { me = null; document.body.classList.remove("teacher"); goTo(LOGIN); return; }
+  if (act === "back") { goTo(progress || LOBBY); return; }   // 結束預覽，回到目前進度
+  if (act === "reset" && !confirm("確定要重新開始嗎？\n全班會回到大廳重新作答（之前的紀錄仍保留在試算表）。")) return;
+  btn.disabled = true;
+  teacherAction(act, btn.getAttribute("data-page") || "").then(function () { btn.disabled = false; });
+});
+
+// 出題組開放頁面（控制台按鈕、或出題組按頁面裡的「下一題」都會用到）
+var busy = false;
+function teacherAction(act, page) {
+  if (busy) return Promise.resolve();
+  busy = true;
+  return update("?action=" + act + "&key=" + encodeURIComponent(me.key) + "&page=" + encodeURIComponent(page), true)
+    .then(function (d) {
+      busy = false;
+      if (d.error) { alert(d.error); return; }
+      if (d.round) { goTo(d.progress || LOBBY); }        // 出題組畫面跟著跳到剛開放的頁面
+      else { alert("連線失敗，請再按一次"); }
+    });
+}
+
+// ---------- 9. 更新畫面（每 0.3 秒） ----------
+var lastNav = "", lastBar = "", lastLobby = "", cardKey = "", lastBg = "";
+// 把精簡寫法整理成畫面需要的樣子：學生不用寫外框、粗體
+function tidy(page) {
+  if (!page || page.dataset.tidy) return;
+  page.dataset.tidy = 1;
+  group(page, ".opt", "opts");                    // 選項 → 四色方塊
+  group(page, ".trap", "traps");                  // 陷阱卡片
+  group(page, ".key", "report");                  // 結尾的關鍵卡片
+  $$(".trap, .key", page).forEach(splitTitle);
+  var yes = $(".yes", page);
+  if (yes && !$("b", yes)) {                      // 「正確答案：C」＋下一行解釋
+    var m = yes.textContent.trim().match(/(正確答案[：:\s]*[A-D])\s*([\s\S]*)/);
+    if (m) {
+      yes.innerHTML = "<b></b><p></p>";
+      yes.firstChild.textContent = m[1];
+      yes.lastChild.textContent = m[2].trim();
+    }
+  }
+}
+function group(page, sel, cls) {
+  var items = $$(sel, page).filter(function (el) { return !el.parentElement.classList.contains(cls); });
+  if (!items.length) return;
+  var wrap = document.createElement("div");
+  wrap.className = cls;
+  items[0].insertAdjacentElement("beforebegin", wrap);
+  items.forEach(function (el) { wrap.appendChild(el); });
+}
+function splitTitle(el) {                         // 「A 標題：說明」→ 標題變粗體
+  if ($("b", el)) return;
+  var t = el.textContent.trim(), i = t.search(/[：:]/);
+  if (i < 0) return;
+  el.textContent = "";
+  var b = document.createElement("b");
+  b.textContent = t.slice(0, i).trim();
+  el.appendChild(b);
+  el.appendChild(document.createTextNode(t.slice(i + 1).trim()));
+}
+
+function render() {
+  var page = pageEl();
+  if (!page) return;
+  tidy(page);
+
+  // 走到不該去的頁面 → 送回去
+  if (!isOpen(current)) {
+    if (!me) { goTo(LOGIN); return; }
+    if (progress !== null) { goTo(home()); return; }
+  }
+
+  // 背景圖
+  var bg = pickBg(page);
+  var src = bg ? bg.getAttribute("src") : "";
+  if (src !== lastBg) {
+    lastBg = src;
+    scene.style.setProperty("--bg", src ? "url('" + src.replace(/'/g, "\\'") + "')" : "none");
+  }
+
+  // 綽號
+  $$(".nickname", page).forEach(function (el) {
+    if (me && el.textContent !== me.name) { el.textContent = me.name; }
+  });
+
+  // 被鎖住的連結先藏起來
+  $$("tw-link", page).forEach(function (l) {
+    var t = linkTarget(l);
+    l.classList.toggle("locked", !!t && current !== LOGIN && !isOpen(t));
+  });
+
+  renderNav();
+  renderLobby(page);
+  renderOptions(page);
+  renderExplain(page);
+  renderEnding(page);
+  renderChart(page);
+  renderTeacherBar();
+}
+setInterval(render, 300);
+
+function renderNav() {
+  var show = current !== LOGIN;
+  nav.style.display = show ? "" : "none";
+  if (!show) return;
+  var oi = openIndex(), view = pageInfo(current);
+  var html = "<b class='phase'>" + esc(PHASE_NAME) + "</b>";
+  for (var q = 1; q <= qCount; q++) {
+    var qi = PAGES.indexOf("題目-" + q), ei = PAGES.indexOf("講解-" + q);
+    var state = (ei !== -1 && ei <= oi) ? "done" : (qi <= oi ? "now" : "todo");
+    var go = state === "done" ? "講解-" + q : "題目-" + q;
+    html += "<span class='" + state + (view && view.q === q ? " viewing" : "")
+          + "' data-go='" + go + "'>題目 " + q + "</span>";
+  }
+  if (PAGES.indexOf(ENDING) !== -1) {
+    html += "<span class='" + (PAGES.indexOf(ENDING) <= oi ? "done" : "todo")
+          + (current === ENDING ? " viewing" : "") + "' data-go='" + ENDING + "'>🏁</span>";
+  }
+  if (html !== lastNav) { nav.innerHTML = html; lastNav = html; }
+}
+
+function renderLobby(page) {
+  var el = $(".lobby", page);
+  if (!el) return;
+  var list = online ? players : (me ? [me] : []);
+  var html = "<div class='lobby-head'><b>" + list.length + "</b> 人已加入</div><div class='lobby-list'>";
+  list.forEach(function (p) {
+    html += "<span" + (me && p.id === me.id ? " class='me'" : "") + ">" + esc(p.name) + "</span>";
+  });
+  html += "</div>";
+  if (!isTeacher()) {
+    html += "<div class='lobby-msg'>" + (online && !progress ? "⏳ 等待出題組開始…" : "")
+          + (me ? "<button class='rename'>✏️ 改綽號</button>" : "") + "</div>";
+  }
+  if (html !== lastLobby || !el.innerHTML) { el.innerHTML = html; lastLobby = html; }
+}
+
+function renderOptions(page) {
+  var info = pageInfo(current);
+  var opts = $$(".opts .opt", page);
+  var wrap = $(".opts", page);
+  if (!info || !opts.length) return;
+  var mine = answers[info.q];
+  var closed = !isTeacher() && (!!mine || !canAnswer(info.q));   // 作答完或時間到：其他選項變淡
+  wrap.classList.toggle("answered", closed);
+  opts.forEach(function (o, k) { o.classList.toggle("chosen", LETTERS[k] === mine); });
+}
+
+// 講解頁：答對看 bg-right、答錯看 bg-wrong，其他人看 bg（找不到圖就用 bg）
+function pickBg(page) {
+  var info = pageInfo(current), mine = info && answers[info.q];
+  var normal = $("img.bg", page), pick = normal;
+  if (info && info.type === "講解" && mine && !isTeacher()) {
+    var correct = correctAnswer(page);
+    var alt = $(mine === correct ? "img.bg-right" : "img.bg-wrong", page);
+    if (correct && alt && !alt.classList.contains("missing")) { pick = alt; }
+  }
+  $$("img.bg, img.bg-right, img.bg-wrong", page).forEach(function (img) {
+    img.classList.toggle("shown", img === pick);             // 手機版顯示被選中的那張
+  });
+  return pick;
+}
+
+// 講解頁：正確答案做成跟選項按鈕一樣；陷阱卡片加上字母方塊、選項全文，標出「你掉入陷阱了」
+function renderExplain(page) {
+  var info = pageInfo(current);
+  if (!info || info.type !== "講解" || page.dataset.decorated) return;
+  page.dataset.decorated = 1;
+  var mine = answers[info.q];
+  var yes = $(".yes", page), correct = correctAnswer(page);
+  if (yes && correct) {
+    yes.setAttribute("data-ans", correct);
+    yes.classList.add("ans-" + correct);
+    var title = $("b", yes);
+    if (title) { title.className = "ans-label"; title.textContent = "✅ 正確答案"; }
+    var why = $("p", yes);                                   // 卡片文字＝passage 裡「正確答案」下一行寫的內容
+    var card = document.createElement("div");
+    card.className = "ans-card";
+    card.innerHTML = "<i></i><span></span>";
+    card.firstChild.textContent = correct;
+    card.lastChild.textContent = why ? why.textContent : "";
+    if (why) { why.remove(); }
+    title ? title.insertAdjacentElement("afterend", card) : yes.prepend(card);
+  }
+  var first = yes || $(".traps", page);
+  if (first) {                                                // 平板、手機：其他內容收進「點我看更多」
+    var more = document.createElement("button");
+    more.className = "more-btn";
+    more.textContent = "📖 點我看更多";
+    more.addEventListener("click", function () {
+      var open = page.classList.toggle("expanded");
+      more.textContent = open ? "收起 ▲" : "📖 點我看更多";
+    });
+    first.insertAdjacentElement("beforebegin", more);
+  }
+  $$(".trap", page).forEach(function (card) {
+    var b = $("b", card);
+    var m = (b ? b.textContent : card.textContent).trim().match(/^([A-D])\s*/);
+    if (!m) return;
+    var letter = m[1];
+    card.classList.add("t-" + letter);
+    if (b) {
+      b.textContent = b.textContent.trim().slice(m[0].length);  // 字母改用彩色方塊顯示
+      var tag = document.createElement("i");
+      tag.className = "tl";
+      tag.textContent = letter;
+      b.prepend(tag);
+    }
+    if (!isTeacher() && mine === letter && mine !== correct) { card.classList.add("mine"); }
+  });
+}
+
+// 結尾頁：個人成績卡＋四張關鍵卡片（每張對應一題）＋彩帶
+var TITLES = ["🌱 再接再厲", "🌱 再接再厲", "📘 潛力新人", "🥈 可靠的專案負責人", "🏆 金牌專案經理"];
+function rateOf(q) {                                   // 全班這題的答對率；沒人作答回傳 null
+  var c = online ? (counts[q] || {}) : {};
+  if (!online && answers[q]) { c[answers[q]] = 1; }
+  var all = 0;
+  for (var x in c) { all += c[x]; }
+  return all ? Math.round((c[answerKey[q]] || 0) * 100 / all) : null;
+}
+function renderEnding(page) {
+  if (current !== ENDING) return;
+  var report = $(".report", page);
+  if (!report) return;
+  var keys = $$(".key", report);
+
+  if (!page.dataset.decorated) {                       // 第一次進來：建立成績卡、幫卡片加上題號
+    page.dataset.decorated = 1;
+    var card = document.createElement("div");
+    card.className = "scorecard";
+    report.insertAdjacentElement("beforebegin", card);
+    keys.forEach(function (key, i) {
+      var head = document.createElement("div");
+      head.className = "key-head";
+      head.innerHTML = "<span></span><em></em>";
+      head.firstChild.innerHTML = "題目 " + (i + 1) + (topics[i + 1] ? "<small>・" + esc(topics[i + 1]) + "</small>" : "");
+      key.prepend(head);
+      var bar = document.createElement("div");
+      bar.className = "key-rate";
+      bar.innerHTML = "<div class='kr-bar'><i></i></div><small></small>";
+      key.appendChild(bar);
+    });
+    if (!isTeacher()) { setTimeout(confetti, 600); }
+  }
+
+  // 個人（或全班）成績
+  var score = 0, done = 0, hardest = null, sum = 0, n = 0;
+  keys.forEach(function (key, i) {
+    var q = i + 1, mine = answers[q], ok = mine && mine === answerKey[q];
+    if (mine) { done++; }
+    if (ok) { score++; }
+    var r = rateOf(q);
+    if (r !== null) { sum += r; n++; if (hardest === null || r < hardest.r) { hardest = { q: q, r: r }; } }
+    key.classList.toggle("ok", !isTeacher() && !!ok);
+    key.classList.toggle("ng", !isTeacher() && !!mine && !ok);
+    var em = $(".key-head em", key);
+    var tag = isTeacher() ? "" : (ok ? "✅ 答對" : (mine ? "🪤 掉入陷阱" : "— 未作答"));
+    if (em.textContent !== tag) { em.textContent = tag; }
+    $(".kr-bar i", key).style.width = (r || 0) + "%";
+    var txt = r === null ? "全班尚無資料" : "全班答對率 " + r + "%";
+    if ($(".key-rate small", key).textContent !== txt) { $(".key-rate small", key).textContent = txt; }
+  });
+
+  var html;
+  if (isTeacher()) {
+    html = "<div class='sc-big'>" + (n ? Math.round(sum / n) : 0) + "<small>%</small></div>"
+         + "<div class='sc-info'><b>全班平均答對率</b>"
+         + (hardest ? "<span>最難的一題：題目 " + hardest.q + "（答對 " + hardest.r + "%）</span>" : "") + "</div>";
+  } else {
+    html = "<div class='sc-big'>" + score + "<small> / " + keys.length + "</small></div>"
+         + "<div class='sc-info'><b>" + TITLES[Math.round(score * 4 / Math.max(keys.length, 1))] + "</b>"
+         + "<span>" + esc(me ? me.name : "") + "，你答對了 " + score + " 題" + (done < keys.length ? "（" + (keys.length - done) + " 題未作答）" : "") + "</span></div>";
+  }
+  var sc = $(".scorecard", page);
+  if (sc && sc.innerHTML !== html) { sc.innerHTML = html; }
+}
+
+function confetti() {                                   // 撒彩帶，5 秒後自動清掉
+  var colors = ["#d7263d", "#1f6fd1", "#c98a00", "#2a8a1a", "#ffd54f", "#ffffff"];
+  var layer = document.createElement("div");
+  layer.className = "confetti";
+  for (var i = 0; i < 80; i++) {
+    var p = document.createElement("i");
+    p.style.left = Math.random() * 100 + "%";
+    p.style.background = colors[i % colors.length];
+    p.style.animationDelay = Math.random() * 1.5 + "s";
+    p.style.animationDuration = 2.5 + Math.random() * 2 + "s";
+    p.style.transform = "rotate(" + Math.random() * 360 + "deg)";
+    layer.appendChild(p);
+  }
+  document.body.appendChild(layer);
+  setTimeout(function () { layer.remove(); }, 6000);
+}
+
+function correctAnswer(page) {
+  var el = $(".yes", page);
+  if (el && el.getAttribute("data-ans")) { return el.getAttribute("data-ans"); }
+  var m = el && el.textContent.match(/正確答案[：:\s]*([A-D])/);
+  return m ? m[1] : null;
+}
+
+function renderChart(page) {
+  var info = pageInfo(current);
+  var mine = info && answers[info.q];
+  var msg = "", waiting = false, correct = null, rate = "";
+
+  if (!info) { box.remove(); return; }
+  if (info.type === "題目") {
+    if (isTeacher()) {
+      var notYet = PAGES.indexOf(current) > openIndex();
+      msg = notYet ? "尚未開放，學生還看不到" : (canAnswer(info.q) ? "同學作答中…" : "作答已結束");
+      waiting = !notYet && canAnswer(info.q);
+    }
+    else if (mine) { msg = canAnswer(info.q) ? "⏳ 已送出！等待出題組公布講解" : "出題組已公布講解"; waiting = canAnswer(info.q); }
+    else if (!canAnswer(info.q)) { msg = "⏰ 作答時間已結束"; }
+    else { box.remove(); return; }                        // 還沒作答：看不到統計
+  } else {
+    correct = correctAnswer(page);
+    if (isTeacher() || !correct) { msg = correct ? "正確答案：" + correct : ""; }
+    else if (!mine) { msg = "你這題沒有作答，正確答案是 " + correct; }
+    else if (mine === correct) { msg = "🎉 答對了！"; }
+    else { msg = "😵 掉進陷阱了！正確答案是 " + correct; }
+    var cc = online ? (counts[info.q] || {}) : (mine ? (function () { var o = {}; o[mine] = 1; return o; })() : {});
+    var all = 0;
+    for (var x in cc) { all += cc[x]; }
+    if (correct && all) { rate = "全班答對率 " + Math.round((cc[correct] || 0) * 100 / all) + "%"; }
+  }
+  if (fails >= 2) { msg = "⚠️ 暫時連不上試算表，重新連線中…"; waiting = true; }
+
+  // 放在選項（或正確答案）下面；電腦版會浮在右上角
+  // 題目頁：放在選項下面；講解頁：放在正確答案上面，一打開就先看到結果
+  var opts = $(".opts", page), yes = $(".yes", page);
+  if (opts) {
+    if (box.previousElementSibling !== opts) { opts.insertAdjacentElement("afterend", box); }
+  } else if (yes || $(".traps", page)) {
+    var anchor = $(".more-btn", page) || yes || $(".traps", page);
+    if (box.nextElementSibling !== anchor) { anchor.insertAdjacentElement("beforebegin", box); }
+  } else { box.remove(); return; }
+
+  var nOpt = Math.min(optCount[info.q] || 4, 4);
+  var key = info.q + "|" + nOpt;
+  if (key !== cardKey) {
+    cardKey = key;
+    var h = "<div class='vb-head'><b>📊 全班作答</b><span class='vb-total'></span></div><div class='vb-chart'>";
+    for (var k = 0; k < nOpt; k++) {
+      h += "<div class='vb-col c" + k + "'><em>0</em><div class='vb-bar'><i></i></div>"
+         + "<span>" + LETTERS[k] + "</span></div>";
+    }
+    box.innerHTML = h + "</div><div class='vb-msg'></div><div class='vb-rate'></div>";
+  }
+
+  var c = online ? (counts[info.q] || {}) : {};
+  if (!online && mine) { c[mine] = 1; }
+  var total = 0, max = 0;
+  for (var j = 0; j < nOpt; j++) { var v = c[LETTERS[j]] || 0; total += v; max = Math.max(max, v); }
+  var joined = online ? players.length : 1;
+  box.querySelector(".vb-total").textContent = total + " / " + Math.max(joined, total) + " 人";
+  $$(".vb-col", box).forEach(function (col, k) {
+    var cnt = c[LETTERS[k]] || 0;
+    col.querySelector("em").textContent = cnt;
+    col.querySelector("i").style.height = (max ? Math.max(4, cnt * 100 / max) : 4) + "%";
+    col.classList.toggle("mine", LETTERS[k] === mine);
+    col.classList.toggle("correct", !!correct && LETTERS[k] === correct);
+    col.classList.toggle("wrong", !!correct && LETTERS[k] !== correct);
+  });
+  box.querySelector(".vb-rate").textContent = rate;
+  var m = box.querySelector(".vb-msg");
+  m.textContent = msg;
+  m.classList.toggle("waiting", waiting);
+}
+
+function renderTeacherBar() {
+  var show = !!isTeacher() && current !== LOGIN;
+  tbar.style.display = show ? "" : "none";
+  if (!show) return;
+  var oi = openIndex();
+  var next = PAGES[oi + 1];
+  var preview = PAGES.indexOf(current) > oi;                   // 出題組正在偷看還沒開放的頁面
+  document.body.classList.toggle("previewing", preview);
+  if (preview) {
+    var ph = "<span class='tb-preview'>👀 預覽中：<b>" + label(current) + "</b>（學生還看不到，全班在「" + label(progress) + "」）</span>"
+      + "<button class='go' data-act='back'>回到目前進度</button>";
+    if (ph !== lastBar) { tbar.innerHTML = ph; lastBar = ph; }
+    return;
+  }
+  var html = "<span class='tb-now'>👩‍🏫 全班目前在：<b>" + (progress === null ? "連線中…" : label(progress)) + "</b>"
+    + "｜" + players.length + " 人" + (fails >= 2 ? "　<em>⚠️ 連不上試算表</em>" : "") + "</span>"
+    + "<button data-act='set' data-page='" + (oi > 0 ? PAGES[oi - 1] : "") + "'" + (oi < 0 ? " disabled" : "") + ">◀ 退回</button>"
+    + (next ? "<button class='go' data-act='set' data-page='" + next + "'>開放「" + label(next) + "」▶</button>"
+            : "<button disabled>已全部開放</button>")
+    + "<button data-act='reset'>🔄 重新開始</button>"
+    + "<button data-act='logout'>登出</button>";
+  if (html !== lastBar) { tbar.innerHTML = html; lastBar = html; }
+}
+
+:: StoryStylesheet [stylesheet]
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap");
+
+/* =========================================================
+   🎨 可以改這裡：字體、顏色、深淺
+   ========================================================= */
+:root {
+  --font: "LXGW WenKai Mono TC", sans-serif;   /* 字體 */
+  --size: 18px;                         /* 文字大小 */
+  --title: #cfe6ff;                     /* 標題顏色 */
+  --button: #3d6fd8;                    /* 按鈕顏色 */
+  --A: #d7263d;                         /* 選項 A 紅 */
+  --B: #1f6fd1;                         /* 選項 B 藍 */
+  --C: #c98a00;                         /* 選項 C 黃 */
+  --D: #2a8a1a;                         /* 選項 D 綠 */
+  --panel: rgba(13, 18, 32, 0.95);      /* 下方文字區深淺：0.95 越小越淡 */
+  --panel-height: 60%;                  /* 深色區高度：越小深色區越矮 */
+  --glass: rgba(15, 22, 40, 0.5);       /* 統計圖毛玻璃：0.5 越小越透明 */
+}
+
+/* =========================================================
+   📦 以下照貼，不用改
+   ========================================================= */
+/* ===== 1. 基本設定 ===== */
+html, body { background: #0d1220; }
+tw-story {
+  background: transparent;
+  color: #eef2f8;
+  font-family: var(--font);
+  font-size: var(--size);
+  line-height: 1.7;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+  justify-content: flex-end;  /* 文字區放在畫面下方 */
+  min-height: 100vh;
+}
+tw-sidebar { display: none; }        /* 不用 Harlowe 的返回箭頭 */
+tw-passage br { display: none; }     /* 移除多餘空行：段落請用 <p> */
+#nav, #vote-box, #teacher-bar, button, input { font-family: var(--font); }
+
+/* ===== 2. 背景圖（滿版） ===== */
+#scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: var(--bg) center top / cover no-repeat;   /* 想調整圖片位置，改 center top */
+}
+tw-passage img.bg, tw-passage img.bg-right, tw-passage img.bg-wrong { display: none; }   /* 圖片交給 #scene 顯示 */
+img.missing { display: none !important; }
+
+/* ===== 3. 文字區（漸層融入圖片） ===== */
+tw-passage {
+  position: relative;
+  max-width: none;
+  padding: 110px 10% 22px;
+  background: linear-gradient(to top, var(--panel) var(--panel-height), transparent);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);   /* 底色變淡後，文字加陰影保持清楚 */
+}
+tw-passage h2, tw-passage h3 { margin: 0 0 6px; color: var(--title); line-height: 1.35; }
+tw-passage h2 { font-size: 1.7em; }
+tw-passage h3 { font-size: 1.3em; }
+tw-passage p  { margin: 0 0 8px; }
+tw-passage ul { margin: 0 0 8px; padding-left: 1.3em; }
+tw-passage li { margin: 4px 0; }
+tw-passage p, tw-passage ul, tw-passage h2, tw-passage h3, .yes, .lobby {
+  max-width: 40em;               /* 每行最多約 40 個字，太長不好讀 */
+}
+
+/* ===== 4. 進度條（程式自動產生） ===== */
+#nav {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  white-space: nowrap;
+  color: #eef2f8;
+}
+#nav span, #nav .phase {
+  padding: 5px 14px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.85em;
+}
+#nav .phase { background: rgba(200, 150, 40, 0.92); border-color: #ffd54f; color: #fff; margin-right: 6px; }  /* 金色：階段 */
+#nav .done  { background: rgba(46, 125, 80, 0.85); border-color: #81c784; cursor: pointer; }                 /* 綠色：已講解 */
+#nav .done::before { content: "✓ "; }
+#nav .now   { background: rgba(40, 90, 150, 0.9); border-color: #8fd3ff; cursor: pointer; }                 /* 藍色：目前這題 */
+#nav .todo  { opacity: 0.55; }
+#nav .viewing { box-shadow: 0 0 0 3px #fff; }
+
+/* ===== 5. 連結按鈕 ===== */
+tw-link {
+  display: block;
+  margin: 8px 0 0;
+  padding: 9px 18px;
+  border-radius: 10px;
+  background: var(--button);
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+}
+tw-link:hover { background: var(--button); filter: brightness(1.15); color: #fff; }
+tw-passage tw-link.visited, tw-passage tw-link.visited:hover { color: #fff; }   /* 點過的連結不要變紫色 */
+tw-link.locked { display: none; }   /* 出題組還沒開放的連結先藏起來 */
+
+/* ===== 6. 登入框 ===== */
+#nickname {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+  margin: 12px 0 0;
+  padding: 12px 16px;
+  border: 2px solid #8fb8de;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #111;
+  font-size: 1.1em;
+}
+body.logging-in tw-passage tw-link { position: relative; color: transparent; pointer-events: none; }
+body.logging-in tw-passage tw-link::after { content: "⏳ 驗證中…"; position: absolute; inset: 12px 0; color: #fff; animation: pulse 1.2s infinite; }
+.shake { animation: shake 0.4s; border-color: #e53935 !important; }
+@keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+
+/* ===== 7. 大廳（已加入的同學） ===== */
+.lobby { margin: 10px 0; padding: 10px 16px; border-radius: 12px; background: rgba(255, 255, 255, 0.06); }
+.lobby-head b { font-size: 1.6em; color: #ffd54f; margin-right: 4px; }
+.lobby-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; max-height: 30vh; overflow-y: auto; }
+.lobby-list span {
+  padding: 4px 12px;
+  border-radius: 16px;
+  background: rgba(143, 184, 222, 0.25);
+  font-size: 0.9em;
+  animation: pop 0.35s ease-out;
+}
+.lobby-list span.me { background: #ffd54f; color: #111; font-weight: bold; }
+.lobby-msg { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; animation: pulse 1.8s infinite; }
+.rename {
+  padding: 4px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: none;
+  color: #ddd;
+  cursor: pointer;
+  animation: none;
+}
+
+/* ===== 8. 作答選項（四色方塊） ===== */
+.opts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* 兩欄；手機會自動變一欄 */
+  gap: 8px;
+  margin: 10px 0;
+}
+.opt {
+  position: relative;
+  padding: 9px 14px 9px 54px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 0.86em;
+  text-shadow: none;
+  line-height: 1.5;
+  cursor: pointer;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s, opacity 0.3s;
+}
+.opt:hover { transform: translateY(-2px); }
+.opt::before {                     /* 左邊的 A B C D */
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.25);
+  font-weight: 900;
+}
+.opt:nth-of-type(1) { background: var(--A); }  .opt:nth-of-type(1)::before { content: "A"; }   /* 紅 */
+.opt:nth-of-type(2) { background: var(--B); }  .opt:nth-of-type(2)::before { content: "B"; }   /* 藍 */
+.opt:nth-of-type(3) { background: var(--C); }  .opt:nth-of-type(3)::before { content: "C"; }   /* 黃 */
+.opt:nth-of-type(4) { background: var(--D); }  .opt:nth-of-type(4)::before { content: "D"; }   /* 綠 */
+.opts.answered .opt { cursor: default; transform: none; }
+.opts.answered .opt:not(.chosen) { opacity: 0.35; }   /* 作答後：其他選項變淡 */
+.opt.chosen { outline: 3px solid #fff; }
+.opt.chosen::after {
+  content: "✔ 你的選擇";
+  position: absolute;
+  right: 10px;
+  top: -12px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: #fff;
+  color: #111;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+/* ===== 9. 講解頁 ===== */
+.yes, .no { padding: 10px 14px; margin: 6px 0 10px; border-radius: 8px; }
+.yes { border-left: 5px solid #81c784; background: rgba(30, 80, 50, 0.85); color: #d6f0d8; }
+.no  { border-left: 5px solid #e57373; background: rgba(90, 30, 40, 0.85); color: #f8c4c4; }
+.yes b { font-size: 1.1em; }
+.yes p, .no p { margin: 4px 0 0; }
+
+/* 正確答案：長得跟選項按鈕一樣（程式自動帶入字母和選項全文） */
+.yes {
+  --ans: var(--D);
+  position: relative;
+  margin: 10px 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #eef2f8;
+  animation: pop 0.5s 0.1s both;
+}
+.yes.ans-A { --ans: var(--A); }
+.yes.ans-B { --ans: var(--B); }
+.yes.ans-C { --ans: var(--C); }
+.yes.ans-D { --ans: var(--D); }
+.ans-label {                      /* 「✅ 正確答案」小標籤 */
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin: 0 0 -8px 14px;
+  padding: 1px 12px;
+  border-radius: 10px;
+  background: #fff;
+  color: #111;
+  font-size: 0.85em !important;
+  text-shadow: none;
+}
+.ans-card {                       /* 正確的那個選項 */
+  position: relative;
+  padding: 14px 16px 12px 62px;
+  border-radius: 12px;
+  background: var(--ans);
+  color: #fff;
+  font-weight: bold;
+  line-height: 1.5;
+  text-shadow: none;
+  box-shadow: 0 0 0 3px #fff, 0 0 26px var(--ans);
+}
+.ans-card i {                     /* 選項字母 */
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  text-align: center;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.25);
+  font-style: normal;
+  font-weight: 900;
+  font-size: 1.1em;
+}
+.yes .why { margin: 10px 2px 0; color: #d6e2f2; }   /* 一句話解釋 */
+.yes .why::before { content: "💡 "; }
+.more-btn { display: none; }      /* 電腦版全部展開，不需要這顆按鈕 */
+
+/* 陷阱卡片：每張用選項的顏色，依序浮上來 */
+.traps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 10px 0 4px;
+  max-width: 64em;
+}
+.trap {
+  --c: #888;
+  position: relative;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border-top: 5px solid var(--c);
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.86em;
+  line-height: 1.5;
+  animation: rise 0.45s both;
+}
+.trap.t-A { --c: var(--A); }
+.trap.t-B { --c: var(--B); }
+.trap.t-C { --c: var(--C); }
+.trap.t-D { --c: var(--D); }
+.trap b { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 1.08em; }
+.trap .tl {                       /* 卡片左上的彩色字母方塊（程式自動加上） */
+  flex: none;
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  text-align: center;
+  border-radius: 7px;
+  background: var(--c);
+  color: #fff;
+  font-style: normal;
+  font-weight: 900;
+}
+.trap-opt {                       /* 這個選項的全文（程式自動加上，電腦版才顯示） */
+  margin: 2px 0 6px;
+  padding-left: 8px;
+  border-left: 2px solid rgba(255, 255, 255, 0.25);
+  color: #b9c3d6;
+  font-size: 0.92em;
+}
+.trap:nth-of-type(1) { animation-delay: 0.45s; }
+.trap:nth-of-type(2) { animation-delay: 0.65s; }
+.trap:nth-of-type(3) { animation-delay: 0.85s; }
+.trap.mine { background: rgba(255, 213, 79, 0.14); box-shadow: 0 0 0 2px rgba(255, 213, 79, 0.75); }
+.trap.mine::after {               /* 學生選錯的那張卡片 */
+  content: "🪤 你掉入陷阱了";
+  position: absolute;
+  top: -12px;
+  right: 8px;
+  padding: 1px 10px;
+  border-radius: 10px;
+  background: #ffd54f;
+  color: #111;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-shadow: none;
+}
+@keyframes rise { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* ===== 10. 核准印章 ===== */
+.stamp {
+  position: absolute;
+  right: 10%;
+  top: 70px;
+  color: #e53935;
+  border: 4px double #e53935;
+  border-radius: 8px;
+  padding: 4px 18px;
+  font-size: 2em;
+  font-weight: 900;
+  transform: rotate(-12deg);
+  animation: stamp 0.5s ease-out;
+}
+@keyframes stamp {
+  from { transform: rotate(-12deg) scale(3); opacity: 0; }
+  to   { transform: rotate(-12deg) scale(1); opacity: 1; }
+}
+
+/* ===== 結尾頁：成績卡＋四張關鍵卡片（程式自動填入成績與答對率） ===== */
+.stamp { font-size: 2.6em; padding: 6px 24px; background: none;
+         text-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+         animation: stamp 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+.scorecard {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  max-width: 40em;
+  margin: 8px 0 12px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, rgba(255, 213, 79, 0.25), rgba(255, 213, 79, 0.05));
+  border: 1px solid rgba(255, 213, 79, 0.6);
+  animation: pop 0.5s 0.5s both;
+}
+.sc-big { font-size: 3.2em; font-weight: 900; line-height: 1; color: #ffd54f; white-space: nowrap; }
+.sc-big small { font-size: 0.45em; color: #fff3c4; }
+.sc-info b { display: block; font-size: 1.3em; color: #fff; }
+.sc-info span { color: #d6e2f2; font-size: 0.92em; }
+
+.report {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);   /* 四張卡片排一列；平板、手機變兩欄 */
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.key {
+  --c: #8fb8de;
+  position: relative;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border-top: 5px solid var(--c);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.86em;
+  line-height: 1.5;
+  animation: rise 0.45s both;
+}
+.key:nth-child(1) { animation-delay: 0.8s; }
+.key:nth-child(2) { animation-delay: 1.0s; }
+.key:nth-child(3) { animation-delay: 1.2s; }
+.key:nth-child(4) { animation-delay: 1.4s; }
+.key b { display: block; font-size: 1.15em; color: #fff; }
+.key.ok { --c: #4caf50; background: rgba(46, 125, 80, 0.3); }    /* 答對：綠色 */
+.key.ng { --c: #ffb300; background: rgba(255, 179, 0, 0.14); }   /* 掉入陷阱：黃色 */
+.key-head { display: flex; justify-content: space-between; gap: 6px; margin-bottom: 4px;
+            color: #9fb3cc; font-size: 0.85em; }
+.key-head small { font-size: 1em; }
+.key-head em { font-style: normal; font-weight: bold; color: #fff; white-space: nowrap; }
+.key-rate { margin-top: 8px; }
+.kr-bar { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.15); overflow: hidden; }
+.kr-bar i { display: block; height: 100%; width: 0; background: #ffd54f; transition: width 1s 1.6s ease-out; }
+.key-rate small { color: #c7d3e3; }
+
+.confetti { position: fixed; inset: 0; z-index: 30; pointer-events: none; overflow: hidden; }
+.confetti i {
+  position: absolute;
+  top: -20px;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  animation: fall linear both;
+}
+@keyframes fall { to { top: 105vh; transform: rotate(720deg) translateX(60px); } }
+
+/* ===== 11. 全班作答長條圖（程式自動放進頁面） ===== */
+#vote-box {                     /* 電腦版：浮在右上角的淡色毛玻璃 */
+  position: fixed;
+  top: 76px;
+  right: 24px;
+  z-index: 9;
+  width: 300px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+          backdrop-filter: blur(16px) saturate(1.2);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  color: #eef2f8;
+  font-size: 14px;
+  line-height: 1.4;
+  animation: pop 0.35s ease-out;
+}
+.vb-head { display: flex; justify-content: space-between; align-items: baseline; }
+.vb-head b { color: var(--title); }
+.vb-total { font-size: 1.3em; font-weight: 900; color: #ffd54f; }
+.vb-chart { display: flex; gap: 10px; height: 150px; margin-top: 8px; }
+.vb-col { flex: 1; display: flex; flex-direction: column; align-items: center; transition: opacity 0.4s; }
+.vb-col em { font-style: normal; font-weight: 900; font-size: 1.2em; }
+.vb-bar { flex: 1; width: 100%; display: flex; align-items: flex-end; }
+.vb-bar i { display: block; width: 100%; height: 4%; border-radius: 6px 6px 0 0; transition: height 0.6s ease-out; }
+.vb-col span { margin-top: 4px; font-size: 0.9em; white-space: nowrap; }
+.c0 i { background: var(--A); }
+.c1 i { background: var(--B); }
+.c2 i { background: var(--C); }
+.c3 i { background: var(--D); }
+.vb-col.mine span { color: #ffd54f; font-weight: bold; }
+.vb-col.mine span::after { content: " ⭐"; }
+.vb-col.correct span::before { content: "✅ "; }
+.vb-col.correct i { box-shadow: 0 0 14px #fff; }
+.vb-col.wrong { opacity: 0.3; }
+.vb-msg { margin-top: 10px; text-align: center; font-weight: bold; font-size: 1.1em; }
+.vb-msg:empty { display: none; }
+.vb-msg.waiting { animation: pulse 1.8s infinite; }
+.vb-rate { margin-top: 4px; text-align: center; color: #ffd54f; font-weight: bold; }
+.vb-rate:empty { display: none; }
+
+@keyframes pop   { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes pulse { 50% { opacity: 0.45; } }
+
+/* ===== 12. 出題組控制台（只有出題組看得到） ===== */
+#teacher-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.88);
+  border: 1px solid #ffd54f;
+  color: #fff;
+  font-size: 15px;
+}
+#teacher-bar em { font-style: normal; color: #ffb4b4; }
+#teacher-bar button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+#teacher-bar button.go { background: #2a8a1a; border-color: #81c784; font-weight: bold; }
+#teacher-bar button:disabled { opacity: 0.4; cursor: default; }
+body.teacher tw-passage { padding-bottom: 90px; }   /* 留位置給控制台 */
+body.previewing #teacher-bar { border-color: #ff9f43; background: rgba(60, 30, 0, 0.92); }   /* 預覽中：控制台變橘色 */
+body.previewing tw-passage { outline: 4px dashed rgba(255, 159, 67, 0.6); outline-offset: -8px; }
+
+/* ===== 13. 平板 ===== */
+@media (max-width: 1000px) {
+  tw-passage { padding-left: 5%; padding-right: 5%; }
+  .traps { grid-template-columns: 1fr; max-width: 520px; margin-top: 16px; gap: 14px; }
+  .report { grid-template-columns: 1fr 1fr; }
+  tw-passage:not(.expanded) .yes,
+  tw-passage:not(.expanded) .traps { display: none; }   /* 平板、手機：講解頁只看統計圖，其他收起來 */
+  .more-btn {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 0 14px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+  }
+  #vote-box { position: static; width: auto; max-width: 520px; margin: 14px 0;   /* 改放在選項下面 */
+              background: var(--glass); }
+}
+
+/* ===== 14. 手機 ===== */
+@media (max-width: 640px) {
+  tw-story { font-size: 16px; display: block; min-height: 0; }
+  #scene { display: none; }
+  tw-passage { padding: 0 16px 28px; background: #0d1220; }   /* 手機：圖在上、文字在下 */
+  body.teacher tw-passage { padding-bottom: 130px; }
+  tw-passage img.shown {            /* 手機：圖片放在最上面 */
+    display: block;
+    width: calc(100% + 32px);
+    height: 30vh;
+    margin: 0 -16px 14px;
+    object-fit: cover;
+    object-position: center top;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+            mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+  tw-passage h2 { font-size: 1.4em; }
+  tw-passage h3 { font-size: 1.2em; }
+  #nav {                             /* 進度條固定在最上方，可左右滑動 */
+    position: sticky;
+    top: 0;
+    left: auto;
+    transform: none;
+    padding: 8px 12px;
+    gap: 6px;
+    overflow-x: auto;
+    background: rgba(13, 18, 32, 0.92);
+  }
+  #nav span, #nav .phase { font-size: 0.78em; padding: 3px 10px; }
+  .opts { grid-template-columns: 1fr; gap: 8px; }
+  .opt { padding: 10px 12px 10px 52px; }
+  .opts.answered .opt:not(.chosen) {  /* 作答後：其他選項縮成一行，把位置讓給統計圖 */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+  #vote-box { max-width: none; padding: 12px; }
+  .vb-chart { height: 110px; }
+  .stamp { font-size: 1.6em; right: 16px; top: 18vh; }
+  .scorecard { padding: 10px 14px; gap: 12px; }
+  .sc-big { font-size: 2.4em; }
+  .report { gap: 8px; }
+  .key { font-size: 0.82em; padding: 8px 10px; }
+  .key-head small { display: none; }      /* 手機：卡片只寫「題目 1」，主題省略 */
+  #teacher-bar { left: 8px; right: 8px; transform: none; border-radius: 16px; font-size: 13px; }
+  #teacher-bar button { font-size: 13px; padding: 5px 10px; }
+}
